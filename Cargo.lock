@@ -29,3 +29,7 @@ version = "0.1.0"
 [[package]]
 name = "s06-modeling-data"
 version = "0.1.0"
+
+[[package]]
+name = "s07-collections-and-modules"
+version = "0.1.0"
