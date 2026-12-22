@@ -39,7 +39,7 @@ Need to install Rust? Start with [stage 1](stages/01-setup/README.md).
 - [ ] **Project:** [mini `grep`](projects/03-mini-grep/README.md)
 - [ ] 12. [Smart pointers](stages/12-smart-pointers/README.md)
 - [ ] 13. [Concurrency and async](stages/13-concurrency-and-async/README.md)
-- [ ] 14. Beyond the basics
+- [ ] 14. [Beyond the basics](stages/14-beyond-the-basics/README.md)
 - [ ] **Final project:** HTTP server
 
 Stages get a link as they are finished.
