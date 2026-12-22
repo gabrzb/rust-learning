@@ -18,7 +18,7 @@ Need to install Rust? Start with [stage 1](stages/01-setup/README.md).
 ## Path
 
 - [ ] 1. [Setup](stages/01-setup/README.md)
-- [ ] 2. Basics
+- [ ] 2. [Basics](stages/02-basics/README.md)
 - [ ] 3. Memory
 - [ ] 4. [Ownership](stages/04-ownership/README.md)
 - [ ] 5. Borrowing
