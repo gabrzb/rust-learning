@@ -24,7 +24,7 @@ Need to install Rust? Start with [stage 1](stages/01-setup/README.md).
 - [ ] 5. [Borrowing](stages/05-borrowing/README.md)
 - [ ] **Project:** [guessing game](projects/01-guessing-game/README.md)
 - [ ] 6. [Modeling data](stages/06-modeling-data/README.md)
-- [ ] 7. Collections and modules
+- [ ] 7. [Collections and modules](stages/07-collections-and-modules/README.md)
 - [ ] 8. Errors
 - [ ] **Project:** task manager
 - [ ] 9. Generics and traits
@@ -42,4 +42,4 @@ Stages get a link as they are finished.
 
 The `.excalidraw.svg` files show up as images in Markdown and carry the original drawing inside. To edit one, open it at [excalidraw.com](https://excalidraw.com) and export it as SVG with the scene embedded.
 
-Colors mean the same thing everywhere: blue is the stack, orange is the heap, green is a borrow, and red is an error or an invalid value.
+Colors mean the same thing everywhere: blue is the stack, orange is the heap, green is a borrow, and red is an error or an invalid value. Everything else is gray.
