@@ -47,5 +47,9 @@ name = "s10-lifetimes"
 version = "0.1.0"
 
 [[package]]
+name = "s11-closures-and-iterators"
+version = "0.1.0"
+
+[[package]]
 name = "tasks"
 version = "0.1.0"
