@@ -15,6 +15,12 @@ cargo test -p s04-ownership                    # test your exercises
 
 Need to install Rust? Start with [stage 1](stages/01-setup/README.md).
 
+## Folders
+
+- `stages/`: the notes, examples and exercises of each stage.
+- `projects/`: the four projects, with requirements, tests and a starting point for you to complete.
+- `solutions/`: the answers to both. Those of the projects are in `solutions/projects/`.
+
 ## Path
 
 - [ ] 1. [Setup](stages/01-setup/README.md)
@@ -30,7 +36,7 @@ Need to install Rust? Start with [stage 1](stages/01-setup/README.md).
 - [ ] 9. [Generics and traits](stages/09-generics-and-traits/README.md)
 - [ ] 10. [Lifetimes](stages/10-lifetimes/README.md)
 - [ ] 11. [Closures and iterators](stages/11-closures-and-iterators/README.md)
-- [ ] **Project:** mini `grep`
+- [ ] **Project:** [mini `grep`](projects/03-mini-grep/README.md)
 - [ ] 12. Smart pointers
 - [ ] 13. Concurrency and async
 - [ ] 14. Beyond the basics
