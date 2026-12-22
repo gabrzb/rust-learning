@@ -20,7 +20,7 @@ Antes de começar, instale o Rust pelo [rustup](https://rustup.rs). No Linux, é
 - [ ] 1. Ambiente
 - [ ] 2. Base
 - [ ] 3. Memória
-- [ ] 4. Ownership
+- [ ] 4. [Ownership](etapas/04-ownership/README.md)
 - [ ] 5. Empréstimos
 - [ ] **Projeto:** jogo de adivinhação
 - [ ] 6. Modelar dados
