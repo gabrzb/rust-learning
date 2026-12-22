@@ -27,7 +27,7 @@ Need to install Rust? Start with [stage 1](stages/01-setup/README.md).
 - [ ] 7. [Collections and modules](stages/07-collections-and-modules/README.md)
 - [ ] 8. [Errors](stages/08-errors/README.md)
 - [ ] **Project:** [task manager](projects/02-task-manager/README.md)
-- [ ] 9. Generics and traits
+- [ ] 9. [Generics and traits](stages/09-generics-and-traits/README.md)
 - [ ] 10. Lifetimes
 - [ ] 11. Closures and iterators
 - [ ] **Project:** mini `grep`
