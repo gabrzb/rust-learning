@@ -37,7 +37,7 @@ Need to install Rust? Start with [stage 1](stages/01-setup/README.md).
 - [ ] 10. [Lifetimes](stages/10-lifetimes/README.md)
 - [ ] 11. [Closures and iterators](stages/11-closures-and-iterators/README.md)
 - [ ] **Project:** [mini `grep`](projects/03-mini-grep/README.md)
-- [ ] 12. Smart pointers
+- [ ] 12. [Smart pointers](stages/12-smart-pointers/README.md)
 - [ ] 13. Concurrency and async
 - [ ] 14. Beyond the basics
 - [ ] **Final project:** HTTP server
