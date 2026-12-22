@@ -1,5 +1,5 @@
 #[derive(Clone, Copy, Debug)]
-struct Ponto {
+struct Point {
     x: i32,
     y: i32,
 }
@@ -15,8 +15,8 @@ fn main() {
     y += 1;
     println!("{x} / {y}");
 
-    let p = Ponto { x: 1, y: 2 };
+    let p = Point { x: 1, y: 2 };
     let mut q = p;
     q.x = 10;
-    println!("{p:?} / {q:?}, soma de q: {}", q.x + q.y);
+    println!("{p:?} / {q:?}, sum of q: {}", q.x + q.y);
 }

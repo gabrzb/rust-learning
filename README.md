@@ -1,45 +1,45 @@
-# Aprender Rust
+# Learning Rust
 
-Uma trilha em 14 etapas e 4 projetos, para quem já programa em outra linguagem.
+A path of 14 stages and 4 projects for people who already program in another language.
 
-## Como estudar
+## How to study
 
-1. Leia a nota da etapa e rode os exemplos. Mude algo neles e veja o que o compilador diz.
-2. Resolva os exercícios em `src/lib.rs`, trocando cada `todo!()` pela sua solução.
-3. Rode os testes da etapa. Só abra o `gabarito/` depois de tentar.
+1. Read the stage notes and run the examples. Change something and see what the compiler says.
+2. Solve the exercises in `src/lib.rs`, replacing each `todo!()` with your solution.
+3. Run the stage tests. Open `solutions/` only after you've tried.
 
 ```bash
-cargo run -p e04-ownership --example 01_move   # roda um exemplo
-cargo test -p e04-ownership                    # testa os exercícios
+cargo run -p s04-ownership --example 01_move   # run one example
+cargo test -p s04-ownership                    # test your exercises
 ```
 
-Antes de começar, instale o Rust pelo [rustup](https://rustup.rs). No Linux, é preciso ter também um linker, que vem com o `gcc`.
+Need to install Rust? Start with [stage 1](stages/01-setup/README.md).
 
-## Trilha
+## Path
 
-- [ ] 1. Ambiente
-- [ ] 2. Base
-- [ ] 3. Memória
-- [ ] 4. [Ownership](etapas/04-ownership/README.md)
-- [ ] 5. Empréstimos
-- [ ] **Projeto:** jogo de adivinhação
-- [ ] 6. Modelar dados
-- [ ] 7. Coleções e módulos
-- [ ] 8. Erros
-- [ ] **Projeto:** gerenciador de tarefas
-- [ ] 9. Generics e traits
+- [ ] 1. Setup
+- [ ] 2. Basics
+- [ ] 3. Memory
+- [ ] 4. [Ownership](stages/04-ownership/README.md)
+- [ ] 5. Borrowing
+- [ ] **Project:** guessing game
+- [ ] 6. Modeling data
+- [ ] 7. Collections and modules
+- [ ] 8. Errors
+- [ ] **Project:** task manager
+- [ ] 9. Generics and traits
 - [ ] 10. Lifetimes
-- [ ] 11. Closures e iteradores
-- [ ] **Projeto:** mini `grep`
+- [ ] 11. Closures and iterators
+- [ ] **Project:** mini `grep`
 - [ ] 12. Smart pointers
-- [ ] 13. Concorrência e async
-- [ ] 14. Além do básico
-- [ ] **Projeto final:** servidor HTTP
+- [ ] 13. Concurrency and async
+- [ ] 14. Beyond the basics
+- [ ] **Final project:** HTTP server
 
-As etapas ganham link conforme ficam prontas.
+Stages get a link as they are finished.
 
-## Diagramas
+## Diagrams
 
-Os arquivos `.excalidraw.svg` aparecem como imagem no Markdown e guardam o desenho original. Para editar, abra o arquivo em [excalidraw.com](https://excalidraw.com) e exporte como SVG com a opção de incluir a cena.
+The `.excalidraw.svg` files show up as images in Markdown and carry the original drawing inside. To edit one, open it at [excalidraw.com](https://excalidraw.com) and export it as SVG with the scene embedded.
 
-As cores valem para todos: azul é stack, laranja é heap, verde é empréstimo e vermelho é erro ou valor inválido.
+Colors mean the same thing everywhere: blue is the stack, orange is the heap, green is a borrow, and red is an error or an invalid value.

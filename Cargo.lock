@@ -3,5 +3,5 @@
 version = 4
 
 [[package]]
-name = "e04-ownership"
+name = "s04-ownership"
 version = "0.1.0"
