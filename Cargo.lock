@@ -11,5 +11,9 @@ name = "s02-basics"
 version = "0.1.0"
 
 [[package]]
+name = "s03-memory"
+version = "0.1.0"
+
+[[package]]
 name = "s04-ownership"
 version = "0.1.0"

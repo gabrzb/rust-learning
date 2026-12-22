@@ -1,6 +1,6 @@
 # Move
 
-A `String` has two parts. Three fields sit on the stack: the pointer, the length (`len`) and the capacity (`cap`). The text itself lives on the heap, at the address the pointer holds.
+A `String` keeps three fields on the stack and the text on the heap ([stage 3](../03-memory/02-inside-a-string.md)). So what does an assignment copy?
 
 ```rust
 let s1 = String::from("rust");
