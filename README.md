@@ -29,7 +29,7 @@ Need to install Rust? Start with [stage 1](stages/01-setup/README.md).
 - [ ] **Project:** [task manager](projects/02-task-manager/README.md)
 - [ ] 9. [Generics and traits](stages/09-generics-and-traits/README.md)
 - [ ] 10. [Lifetimes](stages/10-lifetimes/README.md)
-- [ ] 11. Closures and iterators
+- [ ] 11. [Closures and iterators](stages/11-closures-and-iterators/README.md)
 - [ ] **Project:** mini `grep`
 - [ ] 12. Smart pointers
 - [ ] 13. Concurrency and async
