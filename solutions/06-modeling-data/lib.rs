@@ -89,9 +89,9 @@ impl Command {
             return Some(Command::List);
         }
 
-        let Some((name, rest)) = line.split_once(' ') else {
-            return None;
-        };
+        // Short for `let Some((name, rest)) = ... else { return None; };`.
+        // Stage 8 explains the `?`.
+        let (name, rest) = line.split_once(' ')?;
 
         match name {
             "add" if !rest.is_empty() => Some(Command::Add(rest.to_string())),
