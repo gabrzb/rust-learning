@@ -25,7 +25,7 @@ Need to install Rust? Start with [stage 1](stages/01-setup/README.md).
 - [ ] **Project:** [guessing game](projects/01-guessing-game/README.md)
 - [ ] 6. [Modeling data](stages/06-modeling-data/README.md)
 - [ ] 7. [Collections and modules](stages/07-collections-and-modules/README.md)
-- [ ] 8. Errors
+- [ ] 8. [Errors](stages/08-errors/README.md)
 - [ ] **Project:** task manager
 - [ ] 9. Generics and traits
 - [ ] 10. Lifetimes
