@@ -17,3 +17,7 @@ version = "0.1.0"
 [[package]]
 name = "s04-ownership"
 version = "0.1.0"
+
+[[package]]
+name = "s05-borrowing"
+version = "0.1.0"
