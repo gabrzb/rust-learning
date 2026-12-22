@@ -1,3 +1,6 @@
+// Until the macros are solved, the code after each `todo!()` is unreachable.
+#![allow(unreachable_code, clippy::diverging_sub_expression)]
+
 use s14_beyond_the_basics::*;
 use std::collections::HashMap;
 
