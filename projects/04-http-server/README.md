@@ -9,7 +9,7 @@ Listening on http://127.0.0.1:7878
 
 Open the address, and the page in `site/` should appear.
 
-It is for learning. Don't expose it to the internet.
+**It is for learning and must not be exposed to the web.** It has no encryption, no authentication and little defense against abuse. That is why it only accepts addresses of your own machine (requirement 11). Don't get around this with a proxy, a tunnel or port forwarding.
 
 ## The parts
 
@@ -53,6 +53,7 @@ body { ... }
 8. A file that doesn't exist gets `404 Not Found`. Another method gets `405 Method Not Allowed`, with the header `Allow: GET`. Something that isn't HTTP gets `400 Bad Request`.
 9. A client that connects and sends nothing doesn't stop the others, and is disconnected after 5 seconds. A request with more than 8 KB of headers gets 400.
 10. A connection that fails doesn't bring the server down. An invalid folder or address ends the program with code 1 and an error message.
+11. Only a loopback address is accepted, such as `127.0.0.1` or `[::1]`. Any other, including `0.0.0.0`, which means "every network of this machine", is an error like those of item 10. Check it **before** opening the port.
 
 ## Where to start
 
@@ -114,6 +115,13 @@ In a `while let Ok(job) = receiver.lock().unwrap().recv() { ... }`, it lasts unt
 Looking for `..` in the text isn't enough, because a symbolic link can also lead outside. `Path::canonicalize` returns the real path, without `..` and without links, and fails if it doesn't exist. Apply it to the folder and to the file, and compare with `starts_with`.
 
 Remember also that `folder.join("/etc/passwd")` ignores the folder, since the second path is absolute.
+
+</details>
+
+<details>
+<summary>Recognizing a loopback address</summary>
+
+Turn the text into a `std::net::SocketAddr` with `parse`. Its `ip()` has the method `is_loopback()`.
 
 </details>
 

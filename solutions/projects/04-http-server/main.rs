@@ -2,7 +2,7 @@ use std::env;
 use std::error::Error;
 use std::fs;
 use std::io::{self, BufRead, BufReader, Read, Write};
-use std::net::{Shutdown, TcpListener, TcpStream};
+use std::net::{Shutdown, SocketAddr, TcpListener, TcpStream};
 use std::path::{Path, PathBuf};
 use std::process::ExitCode;
 use std::sync::Arc;
@@ -27,7 +27,15 @@ fn main() -> ExitCode {
 fn run() -> Result<(), Box<dyn Error>> {
     let mut args = env::args().skip(1);
     let folder = args.next().ok_or("usage: httpserver <folder> [address]")?;
-    let address = args.next().unwrap_or("127.0.0.1:7878".to_string());
+    let address: SocketAddr = args
+        .next()
+        .unwrap_or("127.0.0.1:7878".to_string())
+        .parse()?;
+
+    // This server is for learning and has no protection against strangers.
+    if !address.ip().is_loopback() {
+        return Err(format!("{address} is visible to the network, use 127.0.0.1").into());
+    }
 
     let root = PathBuf::from(&folder);
     if !root.is_dir() {

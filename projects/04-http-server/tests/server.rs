@@ -154,3 +154,28 @@ fn invalid_arguments() {
         assert!(!output.stderr.is_empty(), "{args:?}");
     }
 }
+
+// If the server starts, it is ended right away: this test never leaves a port
+// open to the network.
+#[test]
+fn refuses_addresses_visible_to_the_network() {
+    for address in ["0.0.0.0:0", "[::]:0", "192.168.0.1:0"] {
+        let mut process = Command::new(env!("CARGO_BIN_EXE_httpserver"))
+            .args([SITE, address])
+            .stdout(Stdio::piped())
+            .stderr(Stdio::null())
+            .spawn()
+            .unwrap();
+
+        let mut line = String::new();
+        let stdout = process.stdout.take().unwrap();
+        BufReader::new(stdout).read_line(&mut line).unwrap();
+        if !line.is_empty() {
+            let _ = process.kill();
+        }
+
+        let status = process.wait().unwrap();
+        assert_eq!(line, "", "{address} was accepted");
+        assert_eq!(status.code(), Some(1), "{address}");
+    }
+}
