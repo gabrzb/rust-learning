@@ -39,5 +39,9 @@ name = "s08-errors"
 version = "0.1.0"
 
 [[package]]
+name = "s09-generics-and-traits"
+version = "0.1.0"
+
+[[package]]
 name = "tasks"
 version = "0.1.0"
