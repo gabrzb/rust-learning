@@ -22,7 +22,7 @@ Need to install Rust? Start with [stage 1](stages/01-setup/README.md).
 - [ ] 3. [Memory](stages/03-memory/README.md)
 - [ ] 4. [Ownership](stages/04-ownership/README.md)
 - [ ] 5. [Borrowing](stages/05-borrowing/README.md)
-- [ ] **Project:** guessing game
+- [ ] **Project:** [guessing game](projects/01-guessing-game/README.md)
 - [ ] 6. Modeling data
 - [ ] 7. Collections and modules
 - [ ] 8. Errors
