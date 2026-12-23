@@ -54,3 +54,9 @@ There are five functions in [src/lib.rs](src/lib.rs). Some tests compare memory 
 cargo test -p s04-ownership
 cargo test -p s04-ownership ex1   # only the first one
 ```
+
+## Further reading
+
+- [The Book: What Is Ownership?](https://doc.rust-lang.org/book/ch04-01-what-is-ownership.html)
+- [Rust by Example: Ownership and moves](https://doc.rust-lang.org/rust-by-example/scope/move.html)
+- [std::ops::Drop](https://doc.rust-lang.org/std/ops/trait.Drop.html)

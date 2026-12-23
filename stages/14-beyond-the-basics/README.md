@@ -55,4 +55,11 @@ println!("{n}");
 cargo test -p s14-beyond-the-basics
 ```
 
+## Further reading
+
+- [The Book: Writing Automated Tests](https://doc.rust-lang.org/book/ch11-00-testing.html)
+- [The Book: Macros](https://doc.rust-lang.org/book/ch20-05-macros.html)
+- [The Book: Unsafe Rust](https://doc.rust-lang.org/book/ch20-01-unsafe-rust.html)
+- [The rustdoc book](https://doc.rust-lang.org/rustdoc/)
+
 After this stage comes the final project: the [HTTP server](../../projects/04-http-server/README.md).

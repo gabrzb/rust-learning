@@ -57,3 +57,8 @@ struct Quote {
 ```bash
 cargo test -p s10-lifetimes
 ```
+
+## Further reading
+
+- [The Book: Validating References with Lifetimes](https://doc.rust-lang.org/book/ch10-03-lifetime-syntax.html)
+- [Rust by Example: Lifetimes](https://doc.rust-lang.org/rust-by-example/scope/lifetime.html)

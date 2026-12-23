@@ -52,4 +52,10 @@ There are six functions in [src/lib.rs](src/lib.rs). None of them needs `clone`.
 cargo test -p s05-borrowing
 ```
 
+## Further reading
+
+- [The Book: References and Borrowing](https://doc.rust-lang.org/book/ch04-02-references-and-borrowing.html)
+- [The Book: The Slice Type](https://doc.rust-lang.org/book/ch04-03-slices.html)
+- [Rust by Example: Borrowing](https://doc.rust-lang.org/rust-by-example/scope/borrow.html)
+
 After this stage, you can build the first project: the [guessing game](../../projects/01-guessing-game/README.md).

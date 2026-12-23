@@ -37,3 +37,9 @@ The two functions in [src/lib.rs](src/lib.rs) are simple on purpose. They show h
 ```bash
 cargo test -p s01-setup
 ```
+
+## Further reading
+
+- [The Book: Getting Started](https://doc.rust-lang.org/book/ch01-00-getting-started.html)
+- [The Cargo Book](https://doc.rust-lang.org/cargo/)
+- [Error codes index](https://doc.rust-lang.org/error_codes/error-index.html)

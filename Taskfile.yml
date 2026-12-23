@@ -1,0 +1,61 @@
+version: '3'
+
+tasks:
+  example:
+    desc: "Run one example: task example -- s04-ownership --example 01_move"
+    cmds:
+      - cargo run -p {{.CLI_ARGS}}
+
+  test:
+    desc: "Test your exercises: task test -- s04-ownership"
+    cmds:
+      - cargo test -p {{.CLI_ARGS}}
+
+  solutions:
+    desc: Run every test against the solutions, in a temporary copy of the repository
+    env:
+      CARGO_TARGET_DIR: '{{.ROOT_DIR}}/target/solutions'
+    cmds:
+      - |
+        set -e
+        tmp=$(mktemp -d)
+        trap 'rm -rf "$tmp"' EXIT
+        cp -R Cargo.toml Cargo.lock stages projects "$tmp"
+        for dir in solutions/[0-9]*; do
+          cp "$dir"/*.rs "$tmp/stages/${dir#solutions/}/src/"
+        done
+        for dir in solutions/projects/*; do
+          cp "$dir"/*.rs "$tmp/projects/${dir#solutions/projects/}/src/"
+        done
+        cd "$tmp"
+        cargo add rand -p guessing-game # adding it is part of the project
+        cargo test --workspace
+
+  fmt:
+    desc: Format every file
+    cmds:
+      - cargo fmt --all
+
+  fmt:check:
+    desc: Fail if any file needs formatting
+    cmds:
+      - cargo fmt --all --check
+
+  lint:
+    desc: Report suspicious code
+    cmds:
+      - cargo clippy --workspace --all-targets -- -D warnings
+
+  check:
+    desc: Format, lint and test the solutions before you commit
+    cmds:
+      - task: fmt
+      - task: lint
+      - task: solutions
+
+  ci:
+    desc: What CI runs. Changes nothing, fails on any problem.
+    cmds:
+      - task: fmt:check
+      - task: lint
+      - task: solutions

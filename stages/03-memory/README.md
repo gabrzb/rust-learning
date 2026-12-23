@@ -43,3 +43,8 @@ There are four functions in [src/lib.rs](src/lib.rs). You will need `with_capaci
 ```bash
 cargo test -p s03-memory
 ```
+
+## Further reading
+
+- [The Book: What Is Ownership?](https://doc.rust-lang.org/book/ch04-01-what-is-ownership.html)
+- [std::string::String](https://doc.rust-lang.org/std/string/struct.String.html)

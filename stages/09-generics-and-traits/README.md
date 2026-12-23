@@ -66,3 +66,8 @@ for item in &items {
 ```bash
 cargo test -p s09-generics-and-traits
 ```
+
+## Further reading
+
+- [The Book: Generic Types, Traits, and Lifetimes](https://doc.rust-lang.org/book/ch10-00-generics.html)
+- [Rust by Example: Traits](https://doc.rust-lang.org/rust-by-example/trait.html)

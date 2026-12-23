@@ -55,3 +55,9 @@ There are five exercises in [src/lib.rs](src/lib.rs). The last one builds a tree
 ```bash
 cargo test -p s12-smart-pointers
 ```
+
+## Further reading
+
+- [The Book: Smart Pointers](https://doc.rust-lang.org/book/ch15-00-smart-pointers.html)
+- [std::rc](https://doc.rust-lang.org/std/rc/index.html)
+- [std::cell](https://doc.rust-lang.org/std/cell/index.html)

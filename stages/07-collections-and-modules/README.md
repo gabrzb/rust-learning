@@ -47,3 +47,9 @@ There are five functions in [src/lib.rs](src/lib.rs) and a module in [src/invent
 ```bash
 cargo test -p s07-collections-and-modules
 ```
+
+## Further reading
+
+- [The Book: Common Collections](https://doc.rust-lang.org/book/ch08-00-common-collections.html)
+- [The Book: Packages, Crates, and Modules](https://doc.rust-lang.org/book/ch07-00-managing-growing-projects-with-packages-crates-and-modules.html)
+- [std::collections](https://doc.rust-lang.org/std/collections/index.html)

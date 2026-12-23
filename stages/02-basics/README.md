@@ -48,3 +48,8 @@ There are six functions in [src/lib.rs](src/lib.rs).
 ```bash
 cargo test -p s02-basics
 ```
+
+## Further reading
+
+- [The Book: Common Programming Concepts](https://doc.rust-lang.org/book/ch03-00-common-programming-concepts.html)
+- [Rust by Example: Flow of Control](https://doc.rust-lang.org/rust-by-example/flow_control.html)

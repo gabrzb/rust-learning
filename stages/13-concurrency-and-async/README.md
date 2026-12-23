@@ -64,3 +64,9 @@ There are five exercises in [src/lib.rs](src/lib.rs): three with threads and two
 ```bash
 cargo test -p s13-concurrency-and-async
 ```
+
+## Further reading
+
+- [The Book: Fearless Concurrency](https://doc.rust-lang.org/book/ch16-00-concurrency.html)
+- [The Book: Async and Await](https://doc.rust-lang.org/book/ch17-00-async-await.html)
+- [std::sync](https://doc.rust-lang.org/std/sync/index.html)

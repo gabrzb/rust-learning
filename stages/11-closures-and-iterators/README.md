@@ -57,4 +57,9 @@ There are seven exercises in [src/lib.rs](src/lib.rs). Solve numbers 3 to 6 with
 cargo test -p s11-closures-and-iterators
 ```
 
+## Further reading
+
+- [The Book: Iterators and Closures](https://doc.rust-lang.org/book/ch13-00-functional-features.html)
+- [std::iter::Iterator](https://doc.rust-lang.org/std/iter/trait.Iterator.html)
+
 After this stage, build the third project: the [mini grep](../../projects/03-mini-grep/README.md).

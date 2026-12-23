@@ -57,3 +57,9 @@ println!("{name:?}");
 ```bash
 cargo test -p s06-modeling-data
 ```
+
+## Further reading
+
+- [The Book: Structs](https://doc.rust-lang.org/book/ch05-00-structs.html)
+- [The Book: Enums and Pattern Matching](https://doc.rust-lang.org/book/ch06-00-enums.html)
+- [std::option](https://doc.rust-lang.org/std/option/index.html)

@@ -61,4 +61,10 @@ println!("{:?}", quarter(8));
 cargo test -p s08-errors
 ```
 
+## Further reading
+
+- [The Book: Error Handling](https://doc.rust-lang.org/book/ch09-00-error-handling.html)
+- [Rust by Example: Error handling](https://doc.rust-lang.org/rust-by-example/error.html)
+- [std::result](https://doc.rust-lang.org/std/result/index.html)
+
 After this stage, build the second project: the [task manager](../../projects/02-task-manager/README.md).
